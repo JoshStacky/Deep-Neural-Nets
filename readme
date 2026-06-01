@@ -1,0 +1,24 @@
+# Deep Neural Networks — Double Descent on MNIST
+
+Reproducing the double descent phenomenon in neural networks using 
+MNIST digit classification.
+
+## Key Result
+Demonstrated that test error follows a double descent curve as hidden 
+layer size increases from 2 to 1,024 nodes — first decreasing, then 
+increasing (classical overfitting), then decreasing again beyond the 
+interpolation threshold.
+
+## What is Double Descent?
+Classical bias-variance tradeoff predicts test error rises once a model
+is large enough to overfit. Double descent shows that sufficiently 
+over-parameterised models can generalise well again — a key insight in
+modern deep learning theory.
+
+## Setup
+- Dataset: MNIST digit classification (10 classes)
+- Architecture: single hidden layer, varying width (2 → 1,024 nodes)
+- Framework: TensorFlow / Keras
+
+## Tech
+Python, TensorFlow, Keras, NumPy, Matplotlib
